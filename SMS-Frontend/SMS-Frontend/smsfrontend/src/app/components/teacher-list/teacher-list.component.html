@@ -1,0 +1,21 @@
+<h2>Teachers</h2>
+
+<div *ngIf="loading">Loading...</div>
+<div *ngIf="error" style="color:red">{{error}}</div>
+
+<table *ngIf="teachers?.length" class="table">
+  <thead>
+    <tr><th>ID</th><th>Name</th><th>Class</th><th>Subject</th><th>Actions</th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let t of teachers">
+      <td>{{t.tea_id}}</td>
+      <td>{{t.tname}}</td>
+      <td>{{t.classAssign}}</td>
+      <td>{{t.subject}}</td>
+      <td><button (click)="delete(t.tea_id)">Delete</button></td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="!teachers?.length && !loading">No teachers found.</div>

@@ -1,0 +1,34 @@
+# Angular build directory
+/dist
+/tmp
+/out-tsc
+
+# Node dependencies
+/node_modules
+
+# Compiled TypeScript files
+/*.js
+/*.js.map
+
+# IDE and Editor files
+/.idea/
+/.vscode/
+/*.swp
+
+# Logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Environment files
+/src/environments/environment.prod.ts
+/src/environments/environment.ts
+
+# Angular cache and profiling files
+/.angular/
+*.ngsummary.json
+
+# Misc
+.DS_Store
+*.bak
+Thumbs.db

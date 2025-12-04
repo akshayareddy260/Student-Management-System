@@ -1,0 +1,40 @@
+<h3 *ngIf="!id">Add Student</h3>
+<h3 *ngIf="id">Edit Student</h3>
+
+<form [formGroup]="form" (ngSubmit)="save()">
+  <div>
+    <label>Name</label><br />
+    <input formControlName="name" />
+  </div>
+  <div>
+    <label>Age</label><br />
+    <input type="number" formControlName="age" />
+  </div>
+  <div>
+    <label>Class</label><br />
+    <input type="number" formControlName="className" />
+  </div>
+  <div>
+    <label>Mobile</label><br />
+    <input formControlName="mobile" />
+  </div>
+  <div>
+    <label>Email</label><br />
+    <input formControlName="email" />
+  </div>
+  <div>
+    <label>Marks</label><br />
+    <input type="number" formControlName="marks" />
+  </div>
+  <div>
+    <label>Attendance</label><br />
+    <input type="number" formControlName="attendance" />
+  </div>
+
+  <div style="margin-top:12px;">
+    <button type="submit" [disabled]="saving">{{saving ? 'Saving...' : 'Save'}}</button>
+    <button type="button" (click)="router.navigate(['/students'])">Cancel</button>
+  </div>
+
+  <div *ngIf="error" style="color:red">{{error}}</div>
+</form>
